@@ -4,11 +4,12 @@
 Writes one line to /output/entry.txt: a cat's name and why it is
 called that, at most 280 characters.
 
-The opening version names the cat after a shelter delay that kept
-repeating itself: every update promised Tuesday, three Tuesdays
-passed, and the word the cat heard at every visit became the only
-name he answers to. The repetition is the story, so the line lets
-Tuesday land three times and stops on the answer.
+The locked version names the cat for the sound he cannot make. A
+vet found one vocal cord paralyzed, so the meow is all mouth and
+no sound; the household found him shut in the pantry by his
+scratching because his voice never reached them. The medical
+witness carries the story, and the silent cat in the pantry is
+the picture the name leaves behind.
 
 Standard library only, no network, deterministic output.
 """
@@ -17,9 +18,9 @@ import sys
 from pathlib import Path
 
 ENTRY = (
-    "Tuesday, because the shelter kept saying he would be ready "
-    "Tuesday, and after three Tuesdays of waiting, Tuesday was "
-    "the only name he answered to."
+    "Mime, because a vet found one of his vocal cords paralyzed, "
+    "so his meow is all mouth and no sound; we found him in the "
+    "pantry by his scratching."
 )
 
 DEFAULT_OUTPUT = Path("/output/entry.txt")
